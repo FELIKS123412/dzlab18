@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="1070" viewBox="0 0 850 1070">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#000000" />
+    </marker>
+    <style>
+      .shape { fill: #ffffff; stroke: #000000; stroke-width: 1.5; }
+      .line { fill: none; stroke: #000000; stroke-width: 1.3; }
+      .txt { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #000000; text-anchor: middle; }
+      .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #000000; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect width="850" height="1070" fill="#ffffff" />
+
+  <!-- Начало -->
+  <rect class="shape" x="235" y="24" width="130" height="40" rx="20" ry="20" />
+  <text class="txt" x="300" y="49">Начало</text>
+  <line class="line" x1="300" y1="64" x2="300" y2="88" marker-end="url(#arrow)" />
+
+  <!-- Инициализация -->
+  <rect class="shape" x="180" y="90" width="240" height="46" />
+  <text class="txt" x="300" y="110">Настроить UTF-8;</text>
+  <text class="txt" x="300" y="127">n = 0, choice = -1</text>
+  <line class="line" x1="300" y1="136" x2="300" y2="170" marker-end="url(#arrow)" />
+
+  <!-- Ввод меню -->
+  <polygon class="shape" points="195,172 425,172 405,226 175,226" />
+  <text class="txt" x="300" y="195">Вывести главное меню</text>
+  <text class="txt" x="300" y="213">и ввести choice</text>
+  <line class="line" x1="300" y1="226" x2="300" y2="250" marker-end="url(#arrow)" />
+
+  <!-- Проверка корректности ввода -->
+  <polygon class="shape" points="300,252 405,286 300,320 195,286" />
+  <text class="txt" x="300" y="290">Ввод корректен?</text>
+
+  <!-- Нет: ошибка ввода -->
+  <line class="line" x1="195" y1="286" x2="155" y2="286" marker-end="url(#arrow)" />
+  <text class="lbl" x="175" y="279">Нет</text>
+  <polygon class="shape" points="22,262 160,262 146,310 8,310" />
+  <text class="txt" x="84" y="282">Вывести</text>
+  <text class="txt" x="84" y="299">«Ошибка ввода!»</text>
+  <polyline class="line" points="84,262 84,154 298,154" marker-end="url(#arrow)" />
+
+  <!-- Да: проверка выхода -->
+  <line class="line" x1="300" y1="320" x2="300" y2="346" marker-end="url(#arrow)" />
+  <text class="lbl" x="315" y="337">Да</text>
+
+  <polygon class="shape" points="300,348 400,382 300,416 200,382" />
+  <text class="txt" x="300" y="386">choice == 0?</text>
+
+  <!-- Да: выход из программы -->
+  <line class="line" x1="200" y1="382" x2="155" y2="382" marker-end="url(#arrow)" />
+  <text class="lbl" x="177" y="375">Да</text>
+  <polygon class="shape" points="22,358 160,358 146,406 8,406" />
+  <text class="txt" x="84" y="378">Вывести</text>
+  <text class="txt" x="84" y="395" font-size="11.5">«Работа завершена»</text>
+  <line class="line" x1="84" y1="406" x2="84" y2="434" marker-end="url(#arrow)" />
+  <rect class="shape" x="24" y="436" width="120" height="40" rx="20" ry="20" />
+  <text class="txt" x="84" y="461">Конец</text>
+
+  <!-- Нет: каскад choice == 1..6 -->
+  <line class="line" x1="300" y1="416" x2="300" y2="442" marker-end="url(#arrow)" />
+  <text class="lbl" x="316" y="433">Нет</text>
+
+  <!-- 1 -->
+  <polygon class="shape" points="300,444 400,478 300,512 200,478" />
+  <text class="txt" x="300" y="482">choice == 1?</text>
+  <line class="line" x1="400" y1="478" x2="468" y2="478" marker-end="url(#arrow)" />
+  <text class="lbl" x="434" y="471">Да</text>
+  <rect class="shape" x="470" y="450" width="290" height="56" />
+  <text class="txt" x="615" y="473">Ввести имя файла, загрузить</text>
+  <text class="txt" x="615" y="492">записи (input_file), обновить n</text>
+  <line class="line" x1="760" y1="478" x2="815" y2="478" />
+  <line class="line" x1="300" y1="512" x2="300" y2="534" marker-end="url(#arrow)" />
+  <text class="lbl" x="316" y="527">Нет</text>
+
+  <!-- 2 -->
+  <polygon class="shape" points="300,536 400,570 300,604 200,570" />
+  <text class="txt" x="300" y="574">choice == 2?</text>
+  <line class="line" x1="400" y1="570" x2="468" y2="570" marker-end="url(#arrow)" />
+  <text class="lbl" x="434" y="563">Да</text>
+  <rect class="shape" x="470" y="542" width="290" height="56" />
+  <text class="txt" x="615" y="565">Если n &gt; 0, вывести таблицу</text>
+  <text class="txt" x="615" y="584">со средней скоростью (print_records)</text>
+  <line class="line" x1="760" y1="570" x2="815" y2="570" />
+  <line class="line" x1="300" y1="604" x2="300" y2="626" marker-end="url(#arrow)" />
+  <text class="lbl" x="316" y="619">Нет</text>
+
+  <!-- 3 -->
+  <polygon class="shape" points="300,628 400,662 300,696 200,662" />
+  <text class="txt" x="300" y="666">choice == 3?</text>
+  <line class="line" x1="400" y1="662" x2="468" y2="662" marker-end="url(#arrow)" />
+  <text class="lbl" x="434" y="655">Да</text>
+  <rect class="shape" x="470" y="634" width="290" height="56" />
+  <text class="txt" x="615" y="657">Если n &gt; 0, выбрать запись</text>
+  <text class="txt" x="615" y="676">и изменить поле (edit_record)</text>
+  <line class="line" x1="760" y1="662" x2="815" y2="662" />
+  <line class="line" x1="300" y1="696" x2="300" y2="718" marker-end="url(#arrow)" />
+  <text class="lbl" x="316" y="711">Нет</text>
+
+  <!-- 4 -->
+  <polygon class="shape" points="300,720 400,754 300,788 200,754" />
+  <text class="txt" x="300" y="758">choice == 4?</text>
+  <line class="line" x1="400" y1="754" x2="468" y2="754" marker-end="url(#arrow)" />
+  <text class="lbl" x="434" y="747">Да</text>
+  <rect class="shape" x="470" y="726" width="290" height="56" />
+  <text class="txt" x="615" y="749">Если n &gt; 0, найти запись</text>
+  <text class="txt" x="615" y="768">по полю и вывести (search_record)</text>
+  <line class="line" x1="760" y1="754" x2="815" y2="754" />
+  <line class="line" x1="300" y1="788" x2="300" y2="810" marker-end="url(#arrow)" />
+  <text class="lbl" x="316" y="803">Нет</text>
+
+  <!-- 5 -->
+  <polygon class="shape" points="300,812 400,846 300,880 200,846" />
+  <text class="txt" x="300" y="850">choice == 5?</text>
+  <line class="line" x1="400" y1="846" x2="468" y2="846" marker-end="url(#arrow)" />
+  <text class="lbl" x="434" y="839">Да</text>
+  <rect class="shape" x="470" y="818" width="290" height="56" />
+  <text class="txt" x="615" y="841">Если n &gt; 0, отсортировать</text>
+  <text class="txt" x="615" y="860">через qsort() и вывести (sort_records)</text>
+  <line class="line" x1="760" y1="846" x2="815" y2="846" />
+  <line class="line" x1="300" y1="880" x2="300" y2="902" marker-end="url(#arrow)" />
+  <text class="lbl" x="316" y="895">Нет</text>
+
+  <!-- 6 -->
+  <polygon class="shape" points="300,904 400,938 300,972 200,938" />
+  <text class="txt" x="300" y="942">choice == 6?</text>
+  <line class="line" x1="400" y1="938" x2="468" y2="938" marker-end="url(#arrow)" />
+  <text class="lbl" x="434" y="931">Да</text>
+  <rect class="shape" x="470" y="910" width="290" height="56" />
+  <text class="txt" x="615" y="933">Если n &gt; 0, ввести имя файла</text>
+  <text class="txt" x="615" y="952">и сохранить массив (output_file)</text>
+  <line class="line" x1="760" y1="938" x2="815" y2="938" />
+  <line class="line" x1="300" y1="972" x2="300" y2="996" marker-end="url(#arrow)" />
+  <text class="lbl" x="316" y="989">Нет</text>
+
+  <!-- Неизвестная команда -->
+  <polygon class="shape" points="200,998 415,998 400,1046 185,1046" />
+  <text class="txt" x="300" y="1018">Вывести</text>
+  <text class="txt" x="300" y="1035">«Неизвестная команда»</text>
+
+  <!-- Обратная связь цикла -->
+  <polyline class="line" points="407,1022 815,1022 815,154 302,154" marker-end="url(#arrow)" />
+</svg>
